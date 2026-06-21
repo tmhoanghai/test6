@@ -1,0 +1,6 @@
+{
+  "name": "Independence Club Terminal",
+  "description": "Professional terminal-style dashboard for the Independence Chess.com club, featuring member stats, growth analytics, and admin tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
